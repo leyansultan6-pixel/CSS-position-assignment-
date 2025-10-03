@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+div {
+  position: absolute;
+  padding: 10px 20px;
+  background: lightblue;
+  border: 1px solid #333;
+  border-radius: 4px;
+}
+
+.top-left { top: 10px; left: 10px; }
+.top-right { top: 10px; right: 10px; }
+.bottom-left { bottom: 10px; left: 10px; }
+.bottom-right { bottom: 10px; right: 10px; }
+
+.center {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: lightgreen;
+}
